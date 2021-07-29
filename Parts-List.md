@@ -7,3 +7,4 @@ You can use the jetpack up and down keys to control the kerbal's buoyancy too.
 ![](BallastControl2.png)
 ![](SonarRanger.png)
 ![](AquaticRCS.png)
+![](BoatKeels.png)
